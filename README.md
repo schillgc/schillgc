@@ -5,8 +5,8 @@
 
 I connect AI and cloud strategy to the data, infrastructure, security, and operating capabilities needed to deliver reliably at enterprise scale. My experience spans enterprise solution architecture, clinical-data pipelines and machine-learning enablement, mission-critical data-center and network delivery, and large, multi-site programs.
 
-**Current professional context:** CBRE GWS | Direct Line Global  
-**Career focus:** VP / Head of AI Infrastructure and senior enterprise technology leadership  
+**Current professional context:** CBRE GWS | Direct Line Global
+**Career focus:** VP / Head of AI Infrastructure and senior enterprise technology leadership
 **Based in:** Louisville, Kentucky
 
 [LinkedIn](https://www.linkedin.com/in/gavinschilling) · [Portfolio](https://schillingenterprises.github.io/Gavin-Schilling/) · [GitHub repositories](https://github.com/schillgc?tab=repositories)
@@ -40,9 +40,9 @@ These are independent portfolio and community projects. They are not employer or
 
 ## Technical footprint
 
-**Cloud and data:** AWS · clinical-data pipelines · machine-learning enablement · browser-based SQLite  
-**Application engineering:** Python · Django · C# · .NET · HTML · CSS · JavaScript  
-**AI experimentation:** consent-based AI workflows · Ollama · Cloudflare Workers AI  
+**Cloud and data:** AWS · clinical-data pipelines · machine-learning enablement · browser-based SQLite
+**Application engineering:** Python · Django · C# · .NET · HTML · CSS · JavaScript
+**AI experimentation:** consent-based AI workflows · Ollama · Cloudflare Workers AI
 **Delivery and operations:** GitHub Actions · GitHub Pages · automated testing · secure configuration · multi-site infrastructure delivery
 
 This is a snapshot of technologies represented in my work, not a claim that every portfolio project uses every tool.
