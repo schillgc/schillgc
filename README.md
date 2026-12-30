@@ -5,7 +5,7 @@
 
 I connect AI and cloud strategy to the data, infrastructure, security, and operating capabilities needed to deliver reliably at enterprise scale. My experience spans enterprise solution architecture, clinical-data pipelines and machine-learning enablement, mission-critical data-center and network delivery, and large, multi-site programs.
 
-**Current professional context:** CBRE GWS | Direct Line Global
+**Current professional context:** CBRE GWS
 **Career focus:** VP / Head of AI Infrastructure and senior enterprise technology leadership
 **Based in:** Louisville, Kentucky
 
